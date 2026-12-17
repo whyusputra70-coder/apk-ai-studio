@@ -1,0 +1,9 @@
+{
+  "name": "apk-ai-studio-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web AI pembuat APK (WebView & Native) siap deploy ke Vercel",
+  "engines": {
+    "node": ">=18"
+  }
+}
